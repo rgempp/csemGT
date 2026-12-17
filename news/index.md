@@ -2,6 +2,8 @@
 
 ## csemGT 1.0.0
 
+CRAN release: 2026-06-01
+
 ### Initial release
 
 - [`csem_gt()`](https://gempp.cl/csemGT/reference/csem_gt.md) implements
